@@ -1,0 +1,20 @@
+{
+  "name": "golf-hero-platform",
+  "version": "1.0.0",
+  "description": "Golf Performance Tracking with Subscription, Charity, and Monthly Draws",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "devDependencies": {},
+  "keywords": ["golf", "performance", "subscription", "charity", "draws"],
+  "author": "Digital Heroes",
+  "license": "ISC"
+}
